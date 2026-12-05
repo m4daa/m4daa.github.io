@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #myImage {
+            display: block;
+            max-width: 100%;
+            max-height: 80vh;
+            height: auto;
+            margin: 20px auto;
+        }
+
+        #myImage[hidden] {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <button id="myButton">pencet biar ipk 4</button>
+    <img id="myImage" src="davin.jpeg" alt="A colorful landscape" hidden>
+
+    <script>
+        const button = document.getElementById("myButton");
+        const image = document.getElementById("myImage");
+
+        button.addEventListener("click", () => {
+            image.hidden = !image.hidden;
+            button.textContent = image.hidden
+                ? "pencet biar ipk 4"
+                : "dean suka bokep";
+        });
+    </script>
+</body>
+</html>
